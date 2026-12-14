@@ -1,0 +1,11 @@
+{
+  "name": "hono",
+  "type": "module",
+  "dependencies": {
+    "hono": "^5.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
