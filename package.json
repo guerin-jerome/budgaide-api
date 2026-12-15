@@ -2,7 +2,9 @@
   "name": "hono",
   "type": "module",
   "dependencies": {
-    "hono": "^5.0.3"
+    "@vercel/functions": "^4.0.1",
+    "hono": "^5.0.3",
+    "mongodb": "^7.10.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",

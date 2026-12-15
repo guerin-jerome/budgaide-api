@@ -1,6 +1,7 @@
 import { Hono } from 'hono';
 import { logger } from 'hono/logger';
 import { checkReferer } from "./middlewares/checkReferer.js";
+import { AccountHandler } from "./handlers/accounts.handler.js";
 
 const app = new Hono();
 
@@ -15,8 +16,6 @@ app.use(logger(customLogger));
 app.use(checkReferer);
 
 // Handlers
-app.get('/api/infos', (context) => {
-  return context.json({ text: 'Hello world !' });
-});
+app.post('/api/register', AccountHandler.register);
 
 export default app;
