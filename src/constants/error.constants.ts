@@ -5,6 +5,11 @@ export const TECHNICAL_ERROR: AppError = {
     message: "Une erreur technique est survenue, veuillez réessayer."
 }
 
+export const UNAUTHORIZED_ERROR: AppError = {
+    errorCode: "UNAUTHORIZED_ERROR",
+    message: "Votre session est expirée, veuillez vous reconnecter."
+}
+
 export const USER_ALREADY_EXISTS: AppError = {
     errorCode: "USER_ALREADY_EXISTS",
     message: "Ce nom d'utilisateur existe déjà, veuillez changer."
