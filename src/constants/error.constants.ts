@@ -10,6 +10,11 @@ export const USER_ALREADY_EXISTS: AppError = {
     message: "Ce nom d'utilisateur existe déjà, veuillez changer."
 }
 
+export const USER_DOESNT_EXISTS: AppError = {
+    errorCode: "USER_DOESNT_EXISTS",
+    message: "Ce nom d'utilisateur n'existe pas, veuillez changer."
+}
+
 export class DomainException extends Error {
     public code: string;
     constructor(message: string, code: string) {

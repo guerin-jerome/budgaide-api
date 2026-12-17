@@ -6,3 +6,9 @@ export interface AccountRegisterInput {
 }
 
 export type AccountRegisterResponse = { token: string } | AppError;
+
+export interface AccountLoginInput {
+    name: string;
+}
+
+export type AccountLoginResponse = { token: string } | AppError;

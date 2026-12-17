@@ -17,5 +17,6 @@ app.use(checkReferer);
 
 // Handlers
 app.post('/api/register', AccountHandler.register);
+app.post('/api/login', AccountHandler.login);
 
 export default app;
