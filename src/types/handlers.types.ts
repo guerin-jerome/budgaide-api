@@ -5,6 +5,4 @@ export interface AccountRegisterInput {
     name: string;
 }
 
-type AccountRegisterData = AccountRegisterInput & { _id: string; }
-
-export type AccountRegisterResponse = AccountRegisterData | AppError;
+export type AccountRegisterResponse = { token: string } | AppError;
